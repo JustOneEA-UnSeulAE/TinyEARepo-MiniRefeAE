@@ -17646,6 +17646,256 @@ If ESDC were staffing a lead position responsible for Government-wide Disability
 In practical terms, the role resembles a hybrid of a Chief Data Steward, Accessibility Policy Lead, and National Standards Manager, rather than a traditional data administrator. The steward's primary responsibility is not maintaining codes, but ensuring that disability-related data remains authoritative, interoperable, inclusive, privacy-conscious, operationally useful, and trusted across Canada’s disability ecosystem.&#xD;
 </documentation>
     </element>
+    <element xsi:type="archimate:Assessment" name="Security-Related Contract Clause Library [Assessment]" id="id-d45f6e7caf6d444091cce42c65a918ec">
+      <documentation>Executive Summary&#xD;
+&#xD;
+The SharePoint content goes well beyond traditional personnel and facility security clauses. It includes a mature set of data-centric contractual obligations intended for cloud providers (CSPs), managed service providers (MSPs), and outsourced service arrangements handling Government of Canada (GC) information up to Protected B. The material effectively establishes a contractual framework for data governance, protection, residency, access control, auditability, retention, disposition, AI usage, and supplier accountability.&#xD;
+&#xD;
+For ESDC and Service Canada, the strongest elements are the explicit treatment of &quot;Canada's Data&quot; as a protected asset, restrictions on contractor use of data, controls over metadata, requirements for data residency, segregation, retrieval, retention, disposition, AI model training prohibitions, and continuous security assessment requirements. </documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="1. Contractor Responsibility for Protection of Canada's Data [Requirement]" id="id-bea0b5f2126c4f718906746984e2dc11">
+      <documentation>1. Contractor Responsibility for Protection of Canada's Data&#xD;
+The templates establish that all contractor security obligations exist to protect &quot;Canada's Data&quot;, including structured data, unstructured data, files, images, metadata and information processed by contractor systems. Contractors must protect against:&#xD;
+•	Unauthorized access&#xD;
+•	Unauthorized modification&#xD;
+•	Exfiltration&#xD;
+•	Loss of confidentiality&#xD;
+•	Loss of integrity&#xD;
+•	Loss of availability&#xD;
+This becomes the foundational contractual obligation for all subsequent clauses.&#xD;
+ESDC / Service Canada Impact&#xD;
+•	Establishes clear contractual accountability for citizen, benefits, employment, disability, pension and labour market data.&#xD;
+•	Supports compliance with Privacy Act obligations.&#xD;
+•	Supports GC security categorization and Security Assessment &amp; Authorization (SA&amp;A) processes. </documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="4. AI and Canada's Data [Requirement]" id="id-c6f5e52e219d4868a8c3d4a77b9236b6">
+      <documentation>4. AI and Canada's Data&#xD;
+A notable modern clause prohibits:&#xD;
+Use of Canada's Data to train Artificial Intelligence models.&#xD;
+Contractors must also disclose:&#xD;
+•	AI tools used&#xD;
+•	Scope of AI usage&#xD;
+•	Risks and limitations associated with the AI solution&#xD;
+This is among the strongest data-governance clauses in the package.&#xD;
+ESDC Impact&#xD;
+Reduces risks of:&#xD;
+•	Unauthorized model training&#xD;
+•	Data leakage through foundation models&#xD;
+•	Reuse of GC data in commercial AI services&#xD;
+Particularly important given ESDC's large holdings of personal and sensitive program information. </documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="6. Data Segregation [Requirement]" id="id-27d315b9aa8a42a0bcc704fec4f90ce3">
+      <documentation>6. Data Segregation&#xD;
+Contractors must ensure:&#xD;
+•	No co-mingling of GC data with other customers.&#xD;
+•	Logical or physical separation.&#xD;
+•	Multi-tenant isolation protections.&#xD;
+This includes preventing one customer's compromise from affecting another customer or dataset.&#xD;
+ESDC Impact&#xD;
+Important where commercial SaaS and multi-tenant cloud platforms are used.</documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="8. Data Retrieval and Exit Rights [Requirement]" id="id-9e5d465073404a468923f0af2cd18d1e">
+      <documentation>8. Data Retrieval and Exit Rights&#xD;
+Cloud providers must provide the capability to:&#xD;
+•	Export all GC data&#xD;
+•	Export metadata&#xD;
+•	Export configurations&#xD;
+•	Transfer data in machine-readable formats&#xD;
+This addresses vendor lock-in risk.&#xD;
+ESDC Impact&#xD;
+Critical for:&#xD;
+•	Program continuity&#xD;
+•	Business continuity&#xD;
+•	Procurement flexibility&#xD;
+•	Future migration efforts&#xD;
+</documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="2. Data Governance and Classification [Requirement]" id="id-83b68c53ff2d4f4ea11081f06d5f52b8">
+      <documentation>2. Data Governance and Classification&#xD;
+Contractors must maintain cybersecurity policies covering:&#xD;
+•	Data governance&#xD;
+•	Data classification&#xD;
+•	Data privacy&#xD;
+•	Information security&#xD;
+•	Risk management&#xD;
+The requirement formally connects operational security controls to data governance practices.&#xD;
+ESDC Relevance&#xD;
+Supports governance of:&#xD;
+•	Personal information&#xD;
+•	Program information&#xD;
+•	Reference data&#xD;
+•	Administrative data&#xD;
+•	Analytical data&#xD;
+•	Enterprise information assets&#xD;
+Consistent with enterprise data stewardship expectations. </documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="3. Data Access Control [Requirement]" id="id-1eb8cf594ee148c091b82a29c65d53c7">
+      <documentation>3. Data Access Control&#xD;
+Contractors must:&#xD;
+•	Restrict administrative access to GC data.&#xD;
+•	Obtain approval before accessing GC data.&#xD;
+•	Limit access to personnel on a need-to-know basis.&#xD;
+•	Prevent standing or persistent access wherever possible.&#xD;
+ESDC Impact&#xD;
+Highly relevant for:&#xD;
+•	SIN-related information&#xD;
+•	CPP&#xD;
+•	OAS&#xD;
+•	EI&#xD;
+•	Labour Market Information&#xD;
+•	Grants and Contributions data&#xD;
+•	Client records&#xD;
+Supports least privilege and zero-trust principles.</documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="7. Data Migration [Requirement]" id="id-f2732f8a784c4357ba5f33e30f372970">
+      <documentation>7. Data Migration&#xD;
+Contractors must:&#xD;
+•	Protect data during migrations.&#xD;
+•	Encrypt data in motion and at rest.&#xD;
+•	Use approved transfer mechanisms.&#xD;
+•	Obtain approval for exchanges involving subcontractors or third parties.&#xD;
+ESDC Impact&#xD;
+Supports:&#xD;
+•	Legacy modernization initiatives&#xD;
+•	Cloud migrations&#xD;
+•	ETDR-style migrations&#xD;
+•	Case management platform implementations&#xD;
+</documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="9. Data Retention and Disposition [Requirement]" id="id-13fbf60f83a04227bf8a47dfff598057">
+      <documentation>9. Data Retention and Disposition&#xD;
+Contractors must:&#xD;
+•	Retain data according to GC-approved retention periods.&#xD;
+•	Follow disposal requirements.&#xD;
+•	Return records to Canada.&#xD;
+•	Align with Library and Archives Canada valuation tools.&#xD;
+ESDC Impact&#xD;
+Strong alignment with:&#xD;
+•	Information lifecycle management&#xD;
+•	Records management&#xD;
+•	Archival requirements&#xD;
+•	Disposition authorities&#xD;
+</documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="10. Metadata Management [Requirement]" id="id-de9921d1fadf4c3198650c672efe62cc">
+      <documentation>10. Metadata Management&#xD;
+Contractors must disclose:&#xD;
+•	Metadata generated from Canada's data.&#xD;
+•	Additional information derived from GC information assets.&#xD;
+This is relatively uncommon in commercial contracts and is particularly valuable.&#xD;
+ESDC Impact&#xD;
+Supports:&#xD;
+•	Information architecture&#xD;
+•	Data lineage&#xD;
+•	Stewardship&#xD;
+•	Transparency regarding derivative information assets&#xD;
+</documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name="5. Data Residency and Data Location [Requirement]" id="id-150bf6098aed4bbf8fbe637b8b6f1708">
+      <documentation>5. Data Residency and Data Location&#xD;
+Contractors must:&#xD;
+•	Store data in approved locations.&#xD;
+•	Identify data centre locations.&#xD;
+•	Notify Canada when locations change.&#xD;
+•	Restrict movement outside approved regions.&#xD;
+•	Maintain approved storage environments.&#xD;
+The templates also tie data location requirements to:&#xD;
+•	Policy on Service and Digital&#xD;
+•	Directive on Service and Digital&#xD;
+•	Approved security frameworks.&#xD;
+ESDC Impact&#xD;
+Supports:&#xD;
+•	Sovereignty requirements&#xD;
+•	Privacy obligations&#xD;
+•	Security assessments&#xD;
+•	International data transfer risk management</documentation>
+    </element>
+    <element xsi:type="archimate:Requirement" name=" [Requirement]" id="id-0a493922fabe4f49952af9b03ef7e03a"/>
+    <element xsi:type="archimate:Requirement" name=" [Requirement]" id="id-c91bed42a558442ea4a13bdc5eaf5420"/>
+    <element xsi:type="archimate:Requirement" name=" [Requirement]" id="id-74e9e4ffb88a4cc48917b010d549b36c"/>
+    <element xsi:type="archimate:Requirement" name=" [Requirement]" id="id-dea2214fc0b149f7a1f4ebed3bfc6430"/>
+    <element xsi:type="archimate:Driver" name="Directive on Security Management [GC Direction]" id="id-3729f3c1e69145668321157c11594778">
+      <documentation>Directive on Security Management&#xD;
+https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32611&#xD;
+Aims to achieve efficient, effective and accountable management of security within departments and agencies.&#xD;
+Date modified: 2019-07-01&#xD;
+&#xD;
+Relationship to Clauses: Security in contracts and IT controls</documentation>
+    </element>
+    <element xsi:type="archimate:Driver" name="ITSP.50.103 [GC Direction]" id="id-222443e8b38e4dcb87053559c59609e2">
+      <documentation>ITSP.50.103&#xD;
+https://www.cyber.gc.ca/en/guidance/guidance-security-categorization-cloud-based-services-itsp50103&#xD;
+May 2020&#xD;
+ITSP.50.103 Guidance on Security Categorization of Cloud-Based Services is an UNCLASSIFIED publication that is issued under the authority of the Head of the Canadian Centre for Cyber Security  (Cyber Centre).&#xD;
+&#xD;
+Cloud security categorization</documentation>
+    </element>
+    <element xsi:type="archimate:Driver" name="ITSG-33 [GC Direction]" id="id-d3b13e1472a540e784afe066f7453f6d">
+      <documentation>ITSG-33&#xD;
+https://www.cyber.gc.ca/en/guidance/it-security-risk-management-lifecycle-approach-itsg-33&#xD;
+November 2012&#xD;
+The ITSG-33 publication begins by describing the roles, responsibilities and activities that will help GC departments manage IT security risks. These activities are described both at the program level (to assist Departmental Security Officers and IT Security Coordinators (ITSC) in ensuring alignment with the GC standard on the Management of Information Technology Security (MITS) and other Treasury Board of Canada Secretariat (TBS) Policies and Directives) as well as at the IT project level (for project owner, project managers and security practitioners).&#xD;
+&#xD;
+Security controls and risk management</documentation>
+    </element>
+    <element xsi:type="archimate:Driver" name="Policy on Government Security [GC Direction]" id="id-0255e54996c9400ab542d44a91dbb727">
+      <documentation>Policy on Government Security&#xD;
+https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=16578&#xD;
+Provides direction to manage government security in support of the trusted delivery of GC programs and services, the protection of information, individuals and assets, and provides assurance to Canadians, partners, oversight bodies and other stakeholders regarding security management in the GC.&#xD;
+Date modified: 2019-07-01&#xD;
+&#xD;
+Protection of information and assets</documentation>
+    </element>
+    <element xsi:type="archimate:Driver" name="ITSP.50.105 [GC Direction]" id="id-0425dbf0314e4b0f8085a45361746324">
+      <documentation>ITSP.50.105&#xD;
+https://www.cyber.gc.ca/en/guidance/guidance-cloud-security-assessment-and-authorization-itsp50105&#xD;
+May 2020&#xD;
+ITSP.50.105 Guidance on Cloud Security Assessment and Authorization  is an UNCLASSIFIED publication, issued under the authority of the Chief, Communications Security Establishment (CSE).&#xD;
+&#xD;
+Cloud assessment and authorization</documentation>
+    </element>
+    <element xsi:type="archimate:Driver" name="Policy on Service and Digital [GC Direction]" id="id-be75e42fd8694a80ad0beb0962f4ce9c">
+      <documentation>Policy on Service and Digital&#xD;
+https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603&#xD;
+The Policy on Service and Digital and its supporting instruments set out integrated rules for how Government of Canada organizations manage services, information and data, information technology, and cyber security. The policy aims to improve services provided to the public as well as the internal services that support them by promoting digital transformation. The policy incorporates the principles of the Government of Canada’s Digital Standards, helping the government become more agile, open and focused on users.&#xD;
+Date modified: 2025-08-29&#xD;
+&#xD;
+Data hosting and service delivery</documentation>
+    </element>
+    <element xsi:type="archimate:Driver" name="GC Cloud Security Risk Management Approach [GC Direction]" id="id-15beaec7bb8846258520a3f78cf3ff20">
+      <documentation>GC Cloud Security Risk Management Approach&#xD;
+https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/cloud-services/cloud-security-risk-management-approach-procedures.html&#xD;
+Date modified: 2025-10-22&#xD;
+&#xD;
+Security assessment and authorization</documentation>
+    </element>
+    <element xsi:type="archimate:Driver" name="Direction on Secure Use of Commercial Cloud Services (SPIN) [GC Direction]" id="id-73fe78b430224e23a68e41c5286c1af4">
+      <documentation>Direction on Secure Use of Commercial Cloud Services (SPIN)&#xD;
+https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/cloud-services/direction-secure-use-commercial-cloud-services-spin.html&#xD;
+SPIN No.: 2017-01&#xD;
+Date modified: June 23, 2022&#xD;
+ Purpose&#xD;
+The purpose of this Security Policy Implementation Notice (SPIN) is to:&#xD;
+ - support departmentsFootnote1 in understanding existing TBS security policy requirements in the context of cloud computing&#xD;
+ - set out guidance to assist organizations in the secure use of commercial cloud services (cloud services)&#xD;
+&#xD;
+Cloud security expectations</documentation>
+    </element>
+    <element xsi:type="archimate:Driver" name="Library and Archives Canada disposition authorities [GC Direction]" id="id-8f608107170a41a08515a461310432bc">
+      <documentation>Library and Archives Canada disposition authorities&#xD;
+&#xD;
+&#xD;
+Retention and disposal requirements</documentation>
+    </element>
+    <element xsi:type="archimate:Goal" name="Security in contracts and IT controls [Goal]" id="id-edbe2df62722411ab6acf99bf7afb7f6"/>
+    <element xsi:type="archimate:Goal" name="Protection of information and assets [Goal]" id="id-5dfc3210fd454a1583cf046231474792"/>
+    <element xsi:type="archimate:Goal" name="Security assessment and authorization [Goal]" id="id-3664541169764aaf87a4f71d8073c9cf"/>
+    <element xsi:type="archimate:Goal" name="Cloud assessment and authorization [Goal]" id="id-9c6b74e9f0454ed98ec9108c94e7d0e6"/>
+    <element xsi:type="archimate:Goal" name="Cloud security expectations [Goal]" id="id-3a4114a2ee0142c3a011f6905eadc7d5"/>
+    <element xsi:type="archimate:Goal" name="Cloud security categorization [Goal]" id="id-c8a7d6cc7d704808b3eef633b3463fe4"/>
+    <element xsi:type="archimate:Goal" name="Security controls and risk management [Goal]" id="id-7b89898726ce46a6993cf2e5384bd1c4"/>
+    <element xsi:type="archimate:Goal" name="Data hosting and service delivery [Goal]" id="id-593c2582b78344e386e7d98dfc55394b"/>
+    <element xsi:type="archimate:Goal" name="Retention and disposal requirements [Goal]" id="id-b746449939b14dd1899df31bd2ac5573"/>
   </folder>
   <folder name="Implementation &amp; Migration" id="id-861798a5dcc2418eab64cdaefdeeb080" type="implementation_migration">
     <element xsi:type="archimate:Plateau" name="3rd Annual 2022 Digital Transformation in Government Conference (Plateau)" id="id-50a58ac56ba54b23834dc68b028ca8a0">
@@ -19428,6 +19678,8 @@ Stakeholder Lead	Intergovernmental collaboration&#xD;
     <element xsi:type="archimate:Grouping" name="Statistical and research organizations" id="id-27a4cfc9c6554d36a79fc9a9c206d20d"/>
     <element xsi:type="archimate:Grouping" name="Health and disability support organizations" id="id-44592ca5f0514f2ca01380307078a840"/>
     <element xsi:type="archimate:Grouping" name="Federal workforce and pension organizations" id="id-e8e0d1f78d3f445489ce368e9edfab19"/>
+    <element xsi:type="archimate:Grouping" name="Security-Related Clauses Library (DATA-RELATED)" id="id-b2c35e3d2eef4616a201385656c6c24e"/>
+    <element xsi:type="archimate:Grouping" name="Related GC Security and Data Direction" id="id-b482bf6079784711bf67aae9a0a63240"/>
   </folder>
   <folder name="Relations" id="id-2ea02f25b8764d039f4b3e7e236fed25" type="relations">
     <element xsi:type="archimate:SpecializationRelationship" id="id-1fc9998b537248f0ab8efd6853b77d65" source="id-bbea9bb53b0d449e8af710c22edf18bc" target="id-a7f8beac2a2c416c96b351c66b79510c"/>
@@ -22358,6 +22610,34 @@ building a new solution.</documentation>
     <element xsi:type="archimate:AssociationRelationship" id="id-d676f3ef38c64ef1bfab66a1364d2805" source="id-238bed6f29b448c8acb0e8285b5762eb" target="id-4345d926a8824ff8ba5505242ae9417d"/>
     <element xsi:type="archimate:AssociationRelationship" id="id-3079137ce47e426ab95370d3f6800367" source="id-92c1a2d9c495447eb1634b720d207008" target="id-4345d926a8824ff8ba5505242ae9417d"/>
     <element xsi:type="archimate:AssociationRelationship" id="id-c384392fa74a409fbc39d86c136ba54d" source="id-ce1188771124489e95cc856472857327" target="id-ab5cb5652bb54879833691238930d54a"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-821060c58919434587c60b4e1449f87a" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-c6f5e52e219d4868a8c3d4a77b9236b6"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-ef41285740b8422db9ef9cc9b6766b10" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-13fbf60f83a04227bf8a47dfff598057"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-29ef42f8f20d4503b5c92195c2782867" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-1eb8cf594ee148c091b82a29c65d53c7"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-229aa1aec6c24d5d95139818cda75520" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-27d315b9aa8a42a0bcc704fec4f90ce3"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-15fe5ffd24d34eeb936a3342ca673a7b" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-9e5d465073404a468923f0af2cd18d1e"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-698a5bac79a147e58323b4223934717a" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-de9921d1fadf4c3198650c672efe62cc"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-c786072dd8ba4b3db58923368fb9ad1b" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-150bf6098aed4bbf8fbe637b8b6f1708"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-69190f74681047aca097e91d9030bb89" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-bea0b5f2126c4f718906746984e2dc11"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-d675a2e591884564bfd931828438a7e6" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-f2732f8a784c4357ba5f33e30f372970"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-d42b6760029d401d9e6c5140202d1b52" source="id-b2c35e3d2eef4616a201385656c6c24e" target="id-83b68c53ff2d4f4ea11081f06d5f52b8"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-19fe8cd773874958bb216bcb7e529d6a" source="id-b482bf6079784711bf67aae9a0a63240" target="id-3729f3c1e69145668321157c11594778"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-1468b3d233c84ed28929e818d9d0a434" source="id-b482bf6079784711bf67aae9a0a63240" target="id-222443e8b38e4dcb87053559c59609e2"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-56a2186236ec487198d768041cff530a" source="id-b482bf6079784711bf67aae9a0a63240" target="id-0425dbf0314e4b0f8085a45361746324"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-a9279c088ad2484599001566efe6aab2" source="id-b482bf6079784711bf67aae9a0a63240" target="id-73fe78b430224e23a68e41c5286c1af4"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-451460bde9f5424a9a305f3b582881d6" source="id-b482bf6079784711bf67aae9a0a63240" target="id-be75e42fd8694a80ad0beb0962f4ce9c"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-a936a92ee520497e9ddf855da5bf8445" source="id-b482bf6079784711bf67aae9a0a63240" target="id-0255e54996c9400ab542d44a91dbb727"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-1817be226b184c7b855c4d1fad067fcb" source="id-b482bf6079784711bf67aae9a0a63240" target="id-d3b13e1472a540e784afe066f7453f6d"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-d9bd2e3fd3054456b76790e3ad5b5cef" source="id-b482bf6079784711bf67aae9a0a63240" target="id-8f608107170a41a08515a461310432bc"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-8a77700cc8f84bfaaaaa3f8fb342d385" source="id-b482bf6079784711bf67aae9a0a63240" target="id-15beaec7bb8846258520a3f78cf3ff20"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-4142c24294e544438ac52ad0cb862ca7" source="id-3729f3c1e69145668321157c11594778" target="id-edbe2df62722411ab6acf99bf7afb7f6"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-18ccf9c453144e40b1c8451cd179ec63" source="id-5dfc3210fd454a1583cf046231474792" target="id-0255e54996c9400ab542d44a91dbb727"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-57bc2acbbee94f1dbf64d8596828ea92" source="id-3a4114a2ee0142c3a011f6905eadc7d5" target="id-73fe78b430224e23a68e41c5286c1af4"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-cd1757244aaa4688baaea73abb21ffc6" source="id-3664541169764aaf87a4f71d8073c9cf" target="id-15beaec7bb8846258520a3f78cf3ff20"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-826c1e1725574dcab050399618a2647d" source="id-9c6b74e9f0454ed98ec9108c94e7d0e6" target="id-0425dbf0314e4b0f8085a45361746324"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-cded215a80f142ac8234205a816080f1" source="id-c8a7d6cc7d704808b3eef633b3463fe4" target="id-222443e8b38e4dcb87053559c59609e2"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-b0722bbbbe8649d3bc5d2902a76d8e58" source="id-7b89898726ce46a6993cf2e5384bd1c4" target="id-d3b13e1472a540e784afe066f7453f6d"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-cc208f36ed6c496897bbbf84a33a54a6" source="id-593c2582b78344e386e7d98dfc55394b" target="id-be75e42fd8694a80ad0beb0962f4ce9c"/>
+    <element xsi:type="archimate:AssociationRelationship" id="id-c246dca6572b4e31ad0a1eb5d0da4636" source="id-b746449939b14dd1899df31bd2ac5573" target="id-8f608107170a41a08515a461310432bc"/>
   </folder>
   <folder name="Views" id="id-e95b9bd9af9641dd95e8d88989249a9c" type="diagrams">
     <folder name="AEA-DTiG Conference" id="id-74e9492d36164a83981af6dc125acd39">
@@ -28983,6 +29263,169 @@ Appendix 4 – Lineage Verification and Data Asset Migration Report	37&#xD;
 Appendix 5 – Data Governance &amp; Compliance Checklist	39&#xD;
 Appendix 6 – RACI Matrix	41&#xD;
 Appendix 7 - Asset Certification Checklist (Purview Aligned)	43</documentation>
+      </element>
+      <element xsi:type="archimate:ArchimateDiagramModel" name="ESDC-CDOB Security Contract Clauses" id="id-44cf3b01226d4ee79525210247a0eee2">
+        <child xsi:type="archimate:Note" id="id-2df4705f417846129b70f114c9ab07db" font="1|Segoe UI|16.2|1|WINDOWS|1|-27|0|0|0|700|0|0|0|0|3|2|1|34|Segoe UI" textAlignment="1">
+          <bounds y="12" width="445" height="72"/>
+          <content>CDOB's Data Requirements &#xD;
+Clauses For RFI / RFP / Contracts&#xD;
+</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-1677622704b442cd836cb320425ddd32" textPosition="1">
+          <bounds x="354" y="57" width="91" height="27"/>
+          <content>v0.1.20261208</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-c2072539ff7e4bdc9722dfeab3f3a2b6" font="1|Segoe UI|18.0|1|WINDOWS|1|-30|0|0|0|700|0|0|0|0|3|2|1|34|Segoe UI" fontColor="#ffffff" fillColor="#ff0000" textPosition="1">
+          <bounds x="456" y="13" width="130" height="69"/>
+          <content>DRAFT ONLY</content>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-8b6ff9e3a3884c44acf742d8133d4afa" archimateElement="id-0a493922fabe4f49952af9b03ef7e03a">
+          <bounds x="708" y="533" width="174" height="67"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-f29414e416314bfcb6848b12ad72bc15" archimateElement="id-c91bed42a558442ea4a13bdc5eaf5420">
+          <bounds x="433" y="467" width="174" height="67"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-52806250b29a47a9908bf2ef56b4a643" archimateElement="id-74e9e4ffb88a4cc48917b010d549b36c">
+          <bounds x="624" y="456" width="174" height="67"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-7b122012973342c78bd0be097e0f11ad" archimateElement="id-dea2214fc0b149f7a1f4ebed3bfc6430">
+          <bounds x="468" y="564" width="174" height="67"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-c34063dc85654f0ca4329264d374ec75" textAlignment="1" archimateElement="id-b2c35e3d2eef4616a201385656c6c24e">
+          <bounds y="96" width="380" height="336"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-4a7c4a9c0a734f45a2b91d8c8f0a78c2" source="id-c34063dc85654f0ca4329264d374ec75" target="id-d5000dbbb6164af6a8abe87800ebff73" archimateRelationship="id-821060c58919434587c60b4e1449f87a"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-11a84cc335b04029a25d27bdca419216" source="id-c34063dc85654f0ca4329264d374ec75" target="id-10277b874f4f41118a51bac2055da4b4" archimateRelationship="id-ef41285740b8422db9ef9cc9b6766b10"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-08b64a5a316a49c5b8c3217002a2d7b0" source="id-c34063dc85654f0ca4329264d374ec75" target="id-482d612f1c904d2f9868f30954ac0141" archimateRelationship="id-29ef42f8f20d4503b5c92195c2782867"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-433b5e8c60534b7ea0eec29b89820c41" source="id-c34063dc85654f0ca4329264d374ec75" target="id-a8e3c20f9b5949e79e64afea1b18ea34" archimateRelationship="id-229aa1aec6c24d5d95139818cda75520"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-a942b0684edb49719068f61a75ed1099" source="id-c34063dc85654f0ca4329264d374ec75" target="id-7cd3dce51d94403a9b0bd09c5b9b7755" archimateRelationship="id-15fe5ffd24d34eeb936a3342ca673a7b"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-2e467ad8af334ed6900abfde23bd40f6" source="id-c34063dc85654f0ca4329264d374ec75" target="id-6bb4924b72e2485b92acd3db35fd7bba" archimateRelationship="id-698a5bac79a147e58323b4223934717a"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-ad14589030ed4c04b8bb45902d7211b6" source="id-c34063dc85654f0ca4329264d374ec75" target="id-2f142c73e0c1489e99b47b6fd5856c49" archimateRelationship="id-c786072dd8ba4b3db58923368fb9ad1b"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-6d566af8c6e64670b47a93e0801f53f9" source="id-c34063dc85654f0ca4329264d374ec75" target="id-ab979462eda64d0fa9986a859a1d5167" archimateRelationship="id-69190f74681047aca097e91d9030bb89"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-5d60551a578b4aae873e97e10cc00d55" source="id-c34063dc85654f0ca4329264d374ec75" target="id-243eda2991f94377842477bc97234375" archimateRelationship="id-d675a2e591884564bfd931828438a7e6"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-3c7659ecbe144940bbdb69e3de4b6262" source="id-c34063dc85654f0ca4329264d374ec75" target="id-6c8d163016e24512a685cb3cc3fdb329" archimateRelationship="id-d42b6760029d401d9e6c5140202d1b52"/>
+          <child xsi:type="archimate:DiagramObject" id="id-d5000dbbb6164af6a8abe87800ebff73" targetConnections="id-4a7c4a9c0a734f45a2b91d8c8f0a78c2" archimateElement="id-c6f5e52e219d4868a8c3d4a77b9236b6">
+            <bounds x="12" y="218" width="174" height="42"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-10277b874f4f41118a51bac2055da4b4" targetConnections="id-11a84cc335b04029a25d27bdca419216" archimateElement="id-13fbf60f83a04227bf8a47dfff598057">
+            <bounds x="192" y="168" width="174" height="58"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-482d612f1c904d2f9868f30954ac0141" targetConnections="id-08b64a5a316a49c5b8c3217002a2d7b0" archimateElement="id-1eb8cf594ee148c091b82a29c65d53c7">
+            <bounds x="12" y="168" width="174" height="44"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-a8e3c20f9b5949e79e64afea1b18ea34" targetConnections="id-433b5e8c60534b7ea0eec29b89820c41" archimateElement="id-27d315b9aa8a42a0bcc704fec4f90ce3">
+            <bounds x="192" y="24" width="174" height="44"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-7cd3dce51d94403a9b0bd09c5b9b7755" targetConnections="id-a942b0684edb49719068f61a75ed1099" archimateElement="id-9e5d465073404a468923f0af2cd18d1e">
+            <bounds x="192" y="121" width="174" height="42"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-6bb4924b72e2485b92acd3db35fd7bba" targetConnections="id-2e467ad8af334ed6900abfde23bd40f6" archimateElement="id-de9921d1fadf4c3198650c672efe62cc">
+            <bounds x="192" y="234" width="174" height="59"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-2f142c73e0c1489e99b47b6fd5856c49" targetConnections="id-ad14589030ed4c04b8bb45902d7211b6" archimateElement="id-150bf6098aed4bbf8fbe637b8b6f1708">
+            <bounds x="12" y="266" width="174" height="54"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-ab979462eda64d0fa9986a859a1d5167" targetConnections="id-6d566af8c6e64670b47a93e0801f53f9" archimateElement="id-bea0b5f2126c4f718906746984e2dc11">
+            <bounds x="12" y="24" width="174" height="73"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-243eda2991f94377842477bc97234375" targetConnections="id-5d60551a578b4aae873e97e10cc00d55" archimateElement="id-f2732f8a784c4357ba5f33e30f372970">
+            <bounds x="192" y="73" width="174" height="42"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-6c8d163016e24512a685cb3cc3fdb329" targetConnections="id-3c7659ecbe144940bbdb69e3de4b6262" archimateElement="id-83b68c53ff2d4f4ea11081f06d5f52b8">
+            <bounds x="12" y="102" width="174" height="61"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-fe17cd613b81454faf6ec2d6a38af357" textAlignment="1" archimateElement="id-b482bf6079784711bf67aae9a0a63240">
+          <bounds x="561" y="96" width="352" height="348"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-6d33c8fbfb0b46e69df22f498c27e950" source="id-fe17cd613b81454faf6ec2d6a38af357" target="id-a04cf0d45c694a15b52bc2eb2d972498" archimateRelationship="id-19fe8cd773874958bb216bcb7e529d6a"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-cab0232fd816456da6fbf2f2992104e9" source="id-fe17cd613b81454faf6ec2d6a38af357" target="id-886bff584f5e49279e88631dfae9973f" archimateRelationship="id-1468b3d233c84ed28929e818d9d0a434"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-fc24321254c04e1caa7a293125cb6016" source="id-fe17cd613b81454faf6ec2d6a38af357" target="id-18f9afb4758848a184343992d6500280" archimateRelationship="id-56a2186236ec487198d768041cff530a"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-6a948c9da65e44e8aa188e4fe9726fa1" source="id-fe17cd613b81454faf6ec2d6a38af357" target="id-37dbc4d23c844228975c2f427420a802" archimateRelationship="id-a9279c088ad2484599001566efe6aab2"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-a281301466a94e9ea255e43388d63858" source="id-fe17cd613b81454faf6ec2d6a38af357" target="id-cc6c41cba39248fe99d2b5c2171e84e4" archimateRelationship="id-451460bde9f5424a9a305f3b582881d6"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-c2253bf3bb06452ea37e6f42a678b42b" source="id-fe17cd613b81454faf6ec2d6a38af357" target="id-a5be83217c944a68810f95933a361d19" archimateRelationship="id-a936a92ee520497e9ddf855da5bf8445"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-0402b67f58ce493b9d45e4510ca08550" source="id-fe17cd613b81454faf6ec2d6a38af357" target="id-6ec1bc4432764210855ff0b0671e7a64" archimateRelationship="id-1817be226b184c7b855c4d1fad067fcb"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-f0991ed04dbb43c9ba9796f906df0c76" source="id-fe17cd613b81454faf6ec2d6a38af357" target="id-81baca00239448bd8ab29b9d373e33e4" archimateRelationship="id-d9bd2e3fd3054456b76790e3ad5b5cef"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-351b8dd678184bd5b025962a223655ae" source="id-fe17cd613b81454faf6ec2d6a38af357" target="id-86ba6bf0f9b74f49b1384937742141b9" archimateRelationship="id-8a77700cc8f84bfaaaaa3f8fb342d385"/>
+          <child xsi:type="archimate:DiagramObject" id="id-a04cf0d45c694a15b52bc2eb2d972498" targetConnections="id-6d33c8fbfb0b46e69df22f498c27e950" archimateElement="id-3729f3c1e69145668321157c11594778">
+            <bounds x="12" y="24" width="156" height="55"/>
+            <sourceConnection xsi:type="archimate:Connection" id="id-297c0e307629496496635a67fcc2475c" source="id-a04cf0d45c694a15b52bc2eb2d972498" target="id-3136c2558aa047ec81d0ffb90e338892" archimateRelationship="id-4142c24294e544438ac52ad0cb862ca7"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-886bff584f5e49279e88631dfae9973f" targetConnections="id-cab0232fd816456da6fbf2f2992104e9 id-10acd137255943c783b5f8f010dc0ef3" archimateElement="id-222443e8b38e4dcb87053559c59609e2">
+            <bounds x="184" y="24" width="156" height="55"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-18f9afb4758848a184343992d6500280" targetConnections="id-fc24321254c04e1caa7a293125cb6016 id-9ab948a78b6b452ba5acdae34c2834a9" archimateElement="id-0425dbf0314e4b0f8085a45361746324">
+            <bounds x="12" y="287" width="156" height="44"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-37dbc4d23c844228975c2f427420a802" targetConnections="id-6a948c9da65e44e8aa188e4fe9726fa1 id-23a39915e48e48b7a83631f0a51c79ac" archimateElement="id-73fe78b430224e23a68e41c5286c1af4">
+            <bounds x="12" y="148" width="156" height="68"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-cc6c41cba39248fe99d2b5c2171e84e4" targetConnections="id-a281301466a94e9ea255e43388d63858 id-9a19d9334e2c4e15baf331627107ffa9" archimateElement="id-be75e42fd8694a80ad0beb0962f4ce9c">
+            <bounds x="184" y="148" width="156" height="55"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-a5be83217c944a68810f95933a361d19" targetConnections="id-c2253bf3bb06452ea37e6f42a678b42b id-2bf6a9d695194d9eaf583a8641591740" archimateElement="id-0255e54996c9400ab542d44a91dbb727">
+            <bounds x="12" y="83" width="156" height="55"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-6ec1bc4432764210855ff0b0671e7a64" targetConnections="id-0402b67f58ce493b9d45e4510ca08550 id-f1cb110e005d4644ad96dde59785c8fe" archimateElement="id-d3b13e1472a540e784afe066f7453f6d">
+            <bounds x="184" y="83" width="156" height="55"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-81baca00239448bd8ab29b9d373e33e4" targetConnections="id-f0991ed04dbb43c9ba9796f906df0c76 id-e3b4bbae07034dcdb3b3d86681714656" archimateElement="id-8f608107170a41a08515a461310432bc">
+            <bounds x="184" y="215" width="156" height="73"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-86ba6bf0f9b74f49b1384937742141b9" targetConnections="id-351b8dd678184bd5b025962a223655ae id-185286cdf12d49108cfff1b5d47b314d" archimateElement="id-15beaec7bb8846258520a3f78cf3ff20">
+            <bounds x="12" y="224" width="156" height="55"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-3136c2558aa047ec81d0ffb90e338892" targetConnections="id-297c0e307629496496635a67fcc2475c" archimateElement="id-edbe2df62722411ab6acf99bf7afb7f6">
+          <bounds x="395" y="118" width="144" height="55"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-8c223f188fdb4c79b241a6368c55d3e6" archimateElement="id-5dfc3210fd454a1583cf046231474792">
+          <bounds x="395" y="180" width="144" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-2bf6a9d695194d9eaf583a8641591740" source="id-8c223f188fdb4c79b241a6368c55d3e6" target="id-a5be83217c944a68810f95933a361d19" archimateRelationship="id-18ccf9c453144e40b1c8451cd179ec63"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-9d5f075fdacd42b996512472c6bf46ac" archimateElement="id-3664541169764aaf87a4f71d8073c9cf">
+          <bounds x="395" y="312" width="144" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-185286cdf12d49108cfff1b5d47b314d" source="id-9d5f075fdacd42b996512472c6bf46ac" target="id-86ba6bf0f9b74f49b1384937742141b9" archimateRelationship="id-cd1757244aaa4688baaea73abb21ffc6"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-895819ce2b684bc4917fe2e3712c29e8" archimateElement="id-9c6b74e9f0454ed98ec9108c94e7d0e6">
+          <bounds x="395" y="378" width="144" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-9ab948a78b6b452ba5acdae34c2834a9" source="id-895819ce2b684bc4917fe2e3712c29e8" target="id-18f9afb4758848a184343992d6500280" archimateRelationship="id-826c1e1725574dcab050399618a2647d"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-66cdb1a728d740b98ec3dd40f4fe393f" archimateElement="id-3a4114a2ee0142c3a011f6905eadc7d5">
+          <bounds x="395" y="244" width="144" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-23a39915e48e48b7a83631f0a51c79ac" source="id-66cdb1a728d740b98ec3dd40f4fe393f" target="id-37dbc4d23c844228975c2f427420a802" archimateRelationship="id-57bc2acbbee94f1dbf64d8596828ea92"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-f712048dc1ec45fc9c0e83ccfd41c246" archimateElement="id-c8a7d6cc7d704808b3eef633b3463fe4">
+          <bounds x="932" y="118" width="144" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-10acd137255943c783b5f8f010dc0ef3" source="id-f712048dc1ec45fc9c0e83ccfd41c246" target="id-886bff584f5e49279e88631dfae9973f" archimateRelationship="id-cded215a80f142ac8234205a816080f1"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-8fd6a3b1b7b14548a46939f8aa188ddc" archimateElement="id-7b89898726ce46a6993cf2e5384bd1c4">
+          <bounds x="932" y="180" width="144" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-f1cb110e005d4644ad96dde59785c8fe" source="id-8fd6a3b1b7b14548a46939f8aa188ddc" target="id-6ec1bc4432764210855ff0b0671e7a64" archimateRelationship="id-b0722bbbbe8649d3bc5d2902a76d8e58"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-061daa24280b4eaea9dc5d951df4f4f4" archimateElement="id-593c2582b78344e386e7d98dfc55394b">
+          <bounds x="932" y="244" width="144" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-9a19d9334e2c4e15baf331627107ffa9" source="id-061daa24280b4eaea9dc5d951df4f4f4" target="id-cc6c41cba39248fe99d2b5c2171e84e4" archimateRelationship="id-cc208f36ed6c496897bbbf84a33a54a6"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-6df219fe48ee4b12ae2501b6442042de" archimateElement="id-b746449939b14dd1899df31bd2ac5573">
+          <bounds x="932" y="315" width="144" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-e3b4bbae07034dcdb3b3d86681714656" source="id-6df219fe48ee4b12ae2501b6442042de" target="id-81baca00239448bd8ab29b9d373e33e4" archimateRelationship="id-c246dca6572b4e31ad0a1eb5d0da4636"/>
+        </child>
+      </element>
+      <element xsi:type="archimate:ArchimateDiagramModel" name="ESDC-CDOB Data Contract Clauses 2027" id="id-e04e80795cc64c8798a8b81419c3c963">
+        <child xsi:type="archimate:Note" id="id-75964732c58c4d97bccffe183f313a81" font="1|Segoe UI|16.2|1|WINDOWS|1|-27|0|0|0|700|0|0|0|0|3|2|1|34|Segoe UI" textAlignment="1">
+          <bounds x="4" y="3" width="445" height="108"/>
+          <content>CDOB's Security Requirements &#xD;
+Clauses (DATA-RELATED) &#xD;
+For RFI / RFP / Contracts&#xD;
+</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-a36898e65e12472aabba148a49815355" textPosition="1">
+          <bounds x="358" y="84" width="91" height="27"/>
+          <content>v0.1.20261208</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-c0addcb420044ef687f668cb50b9ef6c" font="1|Segoe UI|18.0|1|WINDOWS|1|-30|0|0|0|700|0|0|0|0|3|2|1|34|Segoe UI" fontColor="#ffffff" fillColor="#ff0000" textPosition="1">
+          <bounds x="460" y="27" width="130" height="69"/>
+          <content>DRAFT ONLY</content>
+        </child>
       </element>
     </folder>
     <folder name="GC Language" id="id-43ad03cf472643fb9d735306dc35af0a">
