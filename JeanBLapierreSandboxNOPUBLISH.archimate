@@ -510,13 +510,13 @@ v0.1.20250521</content>
     </folder>
     <element xsi:type="archimate:ArchimateDiagramModel" name="Default View" id="id-bc8a5bbcf1f04e5ba65f2232804a198b">
       <child xsi:type="archimate:DiagramObject" id="id-a212c9062e1f4363866df2101b4e9367" archimateElement="id-fa3de973db6040cab4bcc8a67e599625">
-        <bounds x="142" y="103" width="120" height="30"/>
+        <bounds x="12" y="41" width="120" height="30"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="id-db293fa250c84c8b84aaf685574949e7" archimateElement="id-89fef002cd704b71bb43dd526762d8c6">
-        <bounds x="142" y="132" width="120" height="30"/>
+        <bounds x="12" y="70" width="120" height="30"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="id-2687db4401ea4af9ac21993456831fdd" archimateElement="id-0ccff44f501440bcb5e5c999d19cc823">
-        <bounds x="142" y="74" width="120" height="30"/>
+        <bounds x="12" y="12" width="120" height="30"/>
       </child>
     </element>
   </folder>
